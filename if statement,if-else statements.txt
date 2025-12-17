@@ -1,0 +1,72 @@
+
+
+public class Main {
+ 
+    public static void main(String[] args) {
+      
+      String emp_name = "Meenakshi";
+      int emp_id = 178;
+        String department = "CSE"; 
+        int salary = 6000; 
+       
+       
+        System.out.println(emp_name);
+        System.out.println(emp_id);
+        System.out.println(department);
+        System.out.println(salary);
+       System.out.println(emp_id);
+
+      System.out.println("1. simple 'if' statement:");
+      if(emp_id==178){
+        System.out.println(" >Success: Employee ID 178 found.");
+      }
+        System.out.println("---------------------\n");
+
+
+
+   System.out.println("2.'if-else' statement:");
+      if (emp_name.equals("parthi")){
+        System.out.println(" >  found parthi .");
+      } else{
+           System.out.println(" >  Employee is not parthi . It is " + emp_name +",");
+      }
+        System.out.println("---------------------\n");
+        
+        
+        
+        
+        System.out.println("3. 'if-else-if' Ladder:");
+        if (emp_id >= 110 && emp_id <= 189) {
+            System.out.println("  > Employee is a Senior Staff (ID in 105).");
+        } else if (emp_id >= 100 && emp_id <= 199) {
+            System.out.println("  > Employee is a Junior Staff (ID in 200).");
+        } else if (emp_id >= 300) {
+            System.out.println("  > Employee is an Intern or Contractor.");
+        } else {
+            System.out.println("  > Employee ID is outside standard range.");
+        }
+        System.out.println("---------------------\n");
+        
+        
+        
+        System.out.println("4. 'Nested-if' Statement:");
+        if (emp_id == 178) {
+            System.out.println("  > Outer Check Passed: ID is 101.");
+
+          
+            if (emp_name.startsWith("Alice")) {
+                System.out.println("  > Inner Check Passed: Name starts with Meenakshi.");
+                System.out.println("  >> Conclusion: This is Senior Staff member Alice Smith.");
+            } else {
+                System.out.println("  > Inner Check Failed: Name is not  parthi.");
+                System.out.println("  >> Conclusion: ID 101 belongs to a different employee.");
+            }
+        } else {
+            System.out.println("  > Outer Check Failed: ID is not 101. No further checks needed.");
+        }
+    }
+}
+
+
+
+
